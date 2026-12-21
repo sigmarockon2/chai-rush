@@ -1,0 +1,20 @@
+{
+  "name": "Chai Rush",
+  "short_name": "Chai Rush",
+  "description": "Chai pakdo, mirchi se bacho! Catch falling chai cups, dodge the chillies.",
+  "id": "/",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "portrait",
+  "background_color": "#1d140c",
+  "theme_color": "#1d140c",
+  "lang": "hi",
+  "categories": ["games"],
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
